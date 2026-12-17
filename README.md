@@ -1,6 +1,6 @@
 # Hi, I'm Eldrin Ragaza 👋
 
-### 💻 Software Engineering Student | Full-Stack Developer Intern
+### 💻 Software Engineer | Full-Stack Developer Intern
 
 I'm a BS Information Technology student specializing in **Software Engineering**, passionate about building modern web applications, developing REST APIs, and solving real-world problems through software.
 
