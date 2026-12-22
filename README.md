@@ -8,71 +8,39 @@ During my internship at **Stafify BPO & Digital Agency**, I gained hands-on expe
 
 ---
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
-<p align="left">
+🌐 Frontend Development
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-<img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/>
-</a>
+<p align="left">   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/></a>   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/></a>   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript"/></a>   <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="45" alt="TypeScript"/></a>   <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="45" alt="Bootstrap"/></a>   <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="45" alt="Tailwind CSS"/></a>   <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/></a>   <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="45" alt="Next.js"/></a> </p>
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-<img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/>
-</a>
+⚙️ Backend Development
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://skillicons.dev/icons?i=js" width="45" alt="JavaScript"/>
-</a>
+<p align="left">   <a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" width="45" alt="PHP"/></a>   <a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" width="45" alt="Laravel"/></a>   <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/></a>   <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="45" alt="Supabase"/></a> </p>
 
-<a href="https://www.typescriptlang.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=ts" width="45" alt="TypeScript"/>
-</a>
+🚀 DevOps & Infrastructure
 
-<a href="https://www.getbootstrap.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=bootstrap" width="45" alt="Bootstrap"/>
-</a>
+<p align="left">   <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker"/></a>   <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="45" alt="Linux"/></a>   <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="45" alt="GitHub Actions"/></a>   <a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx" width="45" alt="Nginx"/></a>   <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" width="45" alt="Bash"/></a> </p>
 
-<a href="https://www.tailwindcss.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=tailwind" width="45" alt="Tailwind"/>
-</a>
+Areas of Focus:
 
-<a href="https://react.dev/" target="_blank">
-<img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/>
-</a>
+Containerization with Docker
 
-<a href="https://nextjs.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=nextjs" width="45" alt="Next.js"/>
-</a>
+Linux and server administration
 
-<a href="https://www.php.net/" target="_blank">
-<img src="https://skillicons.dev/icons?i=php" width="45" alt="PHP"/>
-</a>
+CI/CD pipeline fundamentals
 
-<a href="https://laravel.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=laravel" width="45" alt="Laravel"/>
-</a>
+Deployment and hosting management
 
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/>
-</a>
+Web server configuration
 
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
-</a>
+Application monitoring and troubleshooting
 
-<a href="https://github.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
-</a>
+Automation and infrastructure workflows
 
-<a href="https://www.postman.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman"/>
-</a>
+🔧 Development Tools
 
-<a href="https://supabase.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=supabase" width="45" alt="Supabase"/>
-</a>
-
-</p>
+<p align="left">   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/></a>   <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/></a>   <a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman"/></a> </p>
 
 ---
 
