@@ -2,9 +2,7 @@
 
 ### 💻 Software Engineer | Full-Stack Developer
 
-I'm a BS Information Technology student specializing in **Software Engineering**, passionate about building modern web applications, developing REST APIs, and solving real-world problems through software.
-
-During my internship at **Stafify BPO & Digital Agency**, I gained hands-on experience in full-stack development, API development, automated testing, Git workflows, debugging, and enterprise ERP systems.
+I'm a BS Information Technology student specializing in **Software Engineering**, passionate about building modern web applications, developing REST APIs, and solving real-world problems through software. I have hands-on experience in full-stack development, API development, automated testing, Git workflows, debugging, VPS deployment, optimizing deployment script, and enterprise ERP systems.
 
 ---
 
